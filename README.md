@@ -122,4 +122,4 @@ Jatin Jhajharia
 
 B.Tech – Computer Science and Engineering (AI Specialization)
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Jatin8529
